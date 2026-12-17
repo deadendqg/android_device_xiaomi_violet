@@ -10,6 +10,11 @@
     "branch": "sixteen"
   },
   {
+    "repository": "Evolution-X-Devices/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "bka-2"
+  },
+  {
     "repository": "LineageOS/android_kernel_xiaomi_sm6150",
     "target_path": "kernel/xiaomi/sm6150",
     "branch": "lineage-23.2"
