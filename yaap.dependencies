@@ -1,0 +1,17 @@
+[
+  {
+    "repository": "deadendqg/proprietary_vendor_xiaomi_violet",
+    "target_path": "vendor/xiaomi/violet",
+    "branch": "lineage-23.2"
+  },
+  {
+    "repository": "hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "branch": "sixteen"
+  },
+  {
+    "repository": "LineageOS/android_kernel_xiaomi_sm6150",
+    "target_path": "kernel/xiaomi/sm6150",
+    "branch": "lineage-23.2"
+  }
+]
