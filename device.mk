@@ -278,7 +278,9 @@ PRODUCT_COPY_FILES += \
 
 # RIL
 PRODUCT_PACKAGES += \
-    CarrierConfigOverlay
+    CarrierConfigOverlay \
+    ApertureViolet \
+    YAAPSettingsOverlayViolet
 
 # Recovery
 PRODUCT_PACKAGES += \
