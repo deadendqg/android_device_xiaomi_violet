@@ -1,0 +1,5 @@
+runtime_resource_overlay {
+    name: "ApertureViolet",
+    theme: "ApertureViolet",
+    product_specific: true,
+}
