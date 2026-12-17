@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "YAAPSettingsOverlayViolet",
+    product_specific: true,
+}
