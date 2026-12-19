@@ -1,3 +1,11 @@
+# Arrow Stuff
+# Hardware Description
+ro.ext.model=Redmi Note 7 Pro
+ro.ext.processor=Snapdragon 675
+ro.ext.battery=4000
+ro.ext.camera.rear=48,5
+ro.ext.camera.front=13
+
 # Bluetooth
 vendor.bluetooth.soc=cherokee
 
