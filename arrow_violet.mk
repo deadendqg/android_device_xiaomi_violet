@@ -19,8 +19,16 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from violet device
 $(call inherit-product, device/xiaomi/violet/device.mk)
 
+# ArrowOS flags
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_INCLUDE_PIXEL_CHARGER := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
+DEVICE_MAINTAINER := YUREI
+DEVICE_MAINTAINER_LINK := https://t.me/yureixen
+
 # Inherit some common ArrowOS stuff.
 $(call inherit-product, vendor/arrow/config/common.mk)
+include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_NAME := arrow_violet
 PRODUCT_DEVICE := violet
@@ -33,6 +41,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     PRODUCT_NAME="violet"
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
-
-# ArrowOS additions
-DEVICE_MAINTAINER := raghavt20
