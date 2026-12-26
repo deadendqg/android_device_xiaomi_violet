@@ -1,18 +1,26 @@
 [
   {
-    "repository" : "android_vendor_xiaomi_violet",
-    "target_path": "vendor/xiaomi/violet"
+    "repository": "ArrowOS-Devices/android_vendor_xiaomi_violet",
+    "target_path": "vendor/xiaomi/violet",
+    "remote": "github",
+    "branch": "arrow-13.1"
   },
   {
-    "repository" : "android_kernel_xiaomi_violet",
-    "target_path": "kernel/xiaomi/violet"
+    "repository": "ArrowOS-Devices/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "remote": "github",
+    "branch": "arrow-13.1"
   },
   {
-    "repository" : "android_packages_apps_GCamGOPrebuilt",
-    "target_path": "packages/apps/GCamGOPrebuilt"
+    "repository": "ArrowOS-Devices/android_packages_apps_GCamGOPrebuilt",
+    "target_path": "packages/apps/GCamGOPrebuilt",
+    "remote": "github",
+    "branch": "arrow-13.1"
   },
   {
-    "repository" : "android_hardware_xiaomi",
-    "target_path": "hardware/xiaomi"
+    "repository": "ArrowOS-Devices/android_kernel_xiaomi_violet",
+    "target_path": "kernel/xiaomi/violet",
+    "remote": "github",
+    "branch": "arrow-13.1"
   }
 ]
