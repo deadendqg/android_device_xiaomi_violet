@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "PixelOS-AOSP/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi"
+  },
+  {
+    "repository": "LineageOS/android_kernel_xiaomi_sm6150",
+    "target_path": "kernel/xiaomi/sm6150",
+    "branch": "lineage-23.2"
+  },
+  {
+    "repository": "Evolution-X-Devices/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "bka-2"
+  },
+  {
+    "repository": "deadendqg/proprietary_vendor_xiaomi_violet",
+    "target_path": "vendor/xiaomi/violet"
+  }
+]
